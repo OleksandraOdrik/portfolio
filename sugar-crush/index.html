@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Sugar Crush — custom cakes for life's sweetest moments, baked to order in Galway.">
+    <title>SUGAR CRUSH | Custom Cakes</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Homemade+Apple&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600&display=swap">
+    <!-- ?v= changes every time the file changes, so the browser never shows an old copy -->
+    <link rel="stylesheet" href="css/style.css?v=1795791607">
+</head>
+<body>
+<!-- SVG filters that give the big letters their glossy "balloon" look (used from style.css) -->
+<svg class="svg-defs" aria-hidden="true" focusable="false">
+    <filter id="balloon" x="-5%" y="-10%" width="110%" height="130%" color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/>
+        <feSpecularLighting in="blur" surfaceScale="9" specularConstant="1" specularExponent="34" lighting-color="#ffffff" result="spec">
+            <feDistantLight azimuth="240" elevation="52"/>
+        </feSpecularLighting>
+        <feComposite in="spec" in2="SourceAlpha" operator="in" result="shine"/>
+        <feGaussianBlur in="SourceAlpha" stdDeviation="2.5" result="edge"/>
+        <feSpecularLighting in="edge" surfaceScale="4" specularConstant=".9" specularExponent="60" lighting-color="#ffffff" result="spec2">
+            <feDistantLight azimuth="60" elevation="30"/>
+        </feSpecularLighting>
+        <feComposite in="spec2" in2="SourceAlpha" operator="in" result="rim"/>
+        <feComposite in="SourceGraphic" in2="shine" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="lit"/>
+        <feComposite in="lit" in2="rim" operator="arithmetic" k1="0" k2="1" k3=".35" k4="0"/>
+    </filter>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="hero-shell" id="top"><header class="site-header">
+    <a class="brand" href="index.html">SUGAR CRUSH<span>✦</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html" class="is-current" aria-current="page">Home</a>
+        <a href="index.html#shop">Shop</a>
+        <a href="builder.html">Custom Cake</a>
+        <a href="how.html">How it works</a>
+        <a href="index.html#about">About</a>
+    </nav>
+    <a class="bag" href="cart.html" aria-label="Your bag">♡ <span id="bag-count">0</span></a>
+</header>
+    <section class="hero hero-v3" aria-labelledby="hero-title">
+        <div class="satin-wave satin-one" aria-hidden="true"></div>
+        <div class="satin-wave satin-two" aria-hidden="true"></div>
+        <img class="hero-decor decor-left" src="images/cream-left.png" alt="" aria-hidden="true">
+        <img class="hero-decor decor-right" src="images/cherry-right.png" alt="" aria-hidden="true">
+        <div class="hero-center hero-enter">
+            <p class="eyebrow">MADE WITH LOVE ♡</p>
+            <h1 id="hero-title" class="balloon-title balloon"><span>SUGAR</span><span>CRUSH</span></h1>
+            <span class="hero-silver-heart" aria-hidden="true">♥</span>
+            <p class="hero-tagline">Custom cakes for your sweetest moments.</p>
+            <div class="hero-actions">
+                <a class="btn btn-dark" href="#shop">SHOP NOW <span aria-hidden="true">→</span></a>
+                <a class="btn btn-outline" href="builder.html">CUSTOM CAKE</a>
+            </div>
+        </div>
+        <a class="hero-scroll" href="#shop">SCROLL DOWN <span aria-hidden="true">↓</span></a>
+    </section>
+</div>
+
+<main id="main">
+    <div class="benefits" aria-label="Our highlights">
+        <span>♡ Made with love</span><span>✳ Custom designs</span><span>♧ Freshly baked</span><span>✦ Made for your moments</span>
+    </div>
+
+    <section class="section reveal" id="shop">
+        <div class="section-heading">
+            <div><p class="eyebrow">FRESH FROM OUR STUDIO</p><h2>New Arrivals <span>🍒</span></h2></div>
+            <a href="builder.html" class="text-link">Design your own ↗</a>
+        </div>
+        <div class="products" id="new-arrivals" aria-live="polite"><p class="loading">Loading cakes…</p></div>
+    </section>
+
+    <section class="floating-scene reveal" aria-label="Sweet moments">
+        <span class="float-heart heart-left" aria-hidden="true">♥</span>
+        <div class="scene-copy">
+            <p class="eyebrow">EVERY CAKE IS BAKED TO ORDER</p>
+            <h2>Made with Love <span>♡</span></h2>
+            <p>Little details. Big feelings. Sweet memories.</p>
+        </div>
+        <span class="float-heart heart-right" aria-hidden="true">♥</span>
+    </section>
+
+    <section class="custom-section reveal" id="custom">
+        <div class="custom-photo">
+            <img src="images/custom-cake.webp" alt="Decorated pink custom cake with cherries and black ribbons" loading="lazy">
+        </div>
+        <div class="custom-copy">
+            <p class="eyebrow">YOUR CAKE, YOUR RULES</p>
+            <h2>Create<br>Your Cake <span>♡</span></h2>
+            <p>Choose the tiers, flavours, fillings and decorations, and watch your cake come together as you build it.</p>
+            <a class="btn btn-dark" href="builder.html">START CREATING <span aria-hidden="true">→</span></a>
+        </div>
+    </section>
+
+    <section class="section bestsellers reveal">
+        <div class="section-heading">
+            <div><p class="eyebrow">EVERYONE'S FAVOURITES</p><h2>Bestsellers <span>♡</span></h2></div>
+            <a class="text-link" href="#shop">View cakes ↗</a>
+        </div>
+        <div class="products" id="bestsellers" aria-live="polite"><p class="loading">Loading cakes…</p></div>
+    </section>
+
+    <section class="about reveal" id="about">
+        <div class="about-decoration" aria-hidden="true">🍒</div>
+        <div>
+            <p class="eyebrow">A LITTLE ABOUT US</p>
+            <h2>Good cake.<br>Better memories.</h2>
+            <p>At Sugar Crush, we believe every cake tells a story. Thoughtful details, playful designs and a whole lot of love. Every cake is baked to order in Galway.</p>
+            <a class="text-link" href="how.html">How it works ↗</a>
+        </div>
+        <div class="about-heart" aria-hidden="true">♡</div>
+    </section>
+</main>
+<footer>
+    <a class="brand" href="index.html">SUGAR CRUSH<span>✦</span></a>
+    <nav class="footer-nav" aria-label="Footer">
+        <a href="builder.html">Custom Cake</a>
+        <a href="how.html">How it works</a>
+        <a href="cart.html">Your bag</a>
+    </nav>
+    <p>For your sweetest moments ♡</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js?v=1795791607"></script>
+<script src="js/home.js?v=1795791607"></script>
+<a href="../" style="position:fixed;left:16px;bottom:16px;z-index:9999;background:#1d1517;color:#f6eee6;font:600 12px/1 system-ui,sans-serif;padding:11px 15px;border-radius:30px;text-decoration:none;box-shadow:0 8px 24px #0004">← Portfolio · demo version</a>
+</body>
+</html>

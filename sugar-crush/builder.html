@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Sugar Crush — custom cakes for life's sweetest moments, baked to order in Galway.">
+    <title>Create your cake · Sugar Crush</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Homemade+Apple&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600&display=swap">
+    <!-- ?v= changes every time the file changes, so the browser never shows an old copy -->
+    <link rel="stylesheet" href="css/style.css?v=1795791607">
+</head>
+<body>
+<!-- SVG filters that give the big letters their glossy "balloon" look (used from style.css) -->
+<svg class="svg-defs" aria-hidden="true" focusable="false">
+    <filter id="balloon" x="-5%" y="-10%" width="110%" height="130%" color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/>
+        <feSpecularLighting in="blur" surfaceScale="9" specularConstant="1" specularExponent="34" lighting-color="#ffffff" result="spec">
+            <feDistantLight azimuth="240" elevation="52"/>
+        </feSpecularLighting>
+        <feComposite in="spec" in2="SourceAlpha" operator="in" result="shine"/>
+        <feGaussianBlur in="SourceAlpha" stdDeviation="2.5" result="edge"/>
+        <feSpecularLighting in="edge" surfaceScale="4" specularConstant=".9" specularExponent="60" lighting-color="#ffffff" result="spec2">
+            <feDistantLight azimuth="60" elevation="30"/>
+        </feSpecularLighting>
+        <feComposite in="spec2" in2="SourceAlpha" operator="in" result="rim"/>
+        <feComposite in="SourceGraphic" in2="shine" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="lit"/>
+        <feComposite in="lit" in2="rim" operator="arithmetic" k1="0" k2="1" k3=".35" k4="0"/>
+    </filter>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <a class="brand" href="index.html">SUGAR CRUSH<span>✦</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#shop">Shop</a>
+        <a href="builder.html" class="is-current" aria-current="page">Custom Cake</a>
+        <a href="how.html">How it works</a>
+        <a href="index.html#about">About</a>
+    </nav>
+    <a class="bag" href="cart.html" aria-label="Your bag">♡ <span id="bag-count">0</span></a>
+</header>
+<main id="main" class="builder-page" data-start-from="0" data-start-tiers="1">
+    <div class="builder-head">
+        <p class="eyebrow">YOUR CAKE, YOUR RULES</p>
+        <h1 id="builder-title">Create Your Cake <span>♡</span></h1>
+    </div>
+
+    <div class="builder">
+        <section class="stage" aria-label="Your cake">
+            <p class="stage-note" id="stage-note">your design ♡</p>
+            <svg class="cake-svg" id="builder-cake" role="img" aria-label="Picture of your cake"></svg>
+            <p class="stage-hint" id="stage-hint" hidden>Tap a tier to change it</p>
+        </section>
+
+        <section class="panel" aria-labelledby="step-title">
+            <nav class="steps" aria-label="Builder steps">
+                <ol id="steps">
+                    <li><button type="button" data-step="0"><span class="num">1</span>Tiers</button></li>
+                    <li><button type="button" data-step="1"><span class="num">2</span>Sponge</button></li>
+                    <li><button type="button" data-step="2"><span class="num">3</span>Filling</button></li>
+                    <li><button type="button" data-step="3"><span class="num">4</span>Icing</button></li>
+                    <li><button type="button" data-step="4"><span class="num">5</span>Decor</button></li>
+                    <li><button type="button" data-step="5"><span class="num">6</span>Review</button></li>
+                </ol>
+            </nav>
+
+            <p class="step-count">STEP <b id="step-num">01</b> / 06</p>
+            <h2 id="step-title">How many tiers?</h2>
+            <p class="muted" id="step-sub"></p>
+
+            <div class="step-body" id="step-body">
+                <p class="loading">Loading options…</p>
+            </div>
+
+            <div class="panel-foot">
+                <div class="price-box">
+                    <span id="total-serves">Serves 14</span>
+                    <strong id="total-price">€0.00</strong>
+                </div>
+                <div class="panel-nav">
+                    <button type="button" class="btn btn-outline" id="prev-step">BACK</button>
+                    <button type="button" class="btn btn-dark" id="next-step">NEXT <span aria-hidden="true">→</span></button>
+                    <button type="button" class="btn btn-dark" id="add-to-bag" hidden>ADD TO BAG ♡</button>
+                </div>
+            </div>
+        </section>
+    </div>
+</main>
+<footer>
+    <a class="brand" href="index.html">SUGAR CRUSH<span>✦</span></a>
+    <nav class="footer-nav" aria-label="Footer">
+        <a href="builder.html">Custom Cake</a>
+        <a href="how.html">How it works</a>
+        <a href="cart.html">Your bag</a>
+    </nav>
+    <p>For your sweetest moments ♡</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js?v=1795791607"></script>
+<script src="js/cake-render.js?v=1795791607"></script>
+<script src="js/builder.js?v=1795791607"></script>
+<a href="../" style="position:fixed;left:16px;bottom:16px;z-index:9999;background:#1d1517;color:#f6eee6;font:600 12px/1 system-ui,sans-serif;padding:11px 15px;border-radius:30px;text-decoration:none;box-shadow:0 8px 24px #0004">← Portfolio · demo version</a>
+</body>
+</html>

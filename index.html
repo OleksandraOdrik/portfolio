@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <header class="nav">
@@ -61,36 +61,27 @@
     <!-- In progress: Sugar Crush -->
     <article class="wip reveal" id="wip" tabindex="0" role="button" aria-label="View Sugar Crush — in development">
       <div class="wip-cover">
-        <div class="sparkle s1">✦</div><div class="sparkle s2">✧</div><div class="sparkle s3">✦</div>
-        <div class="chrome">Sugar<br>Crush</div>
-        <svg class="cake" viewBox="0 0 240 230" role="img" aria-label="Illustration of a three-tier cake">
-          <defs>
-            <linearGradient id="t1" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffd2e2"/><stop offset="1" stop-color="#f08bb0"/></linearGradient>
-            <linearGradient id="t2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#a77a68"/><stop offset="1" stop-color="#5e3b30"/></linearGradient>
-            <linearGradient id="t3" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff6dc"/><stop offset="1" stop-color="#f1d99a"/></linearGradient>
-            <linearGradient id="plate" x1="0" x2="1"><stop offset="0" stop-color="#d9dde6"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#aab0bd"/></linearGradient>
-          </defs>
-          <ellipse cx="120" cy="212" rx="110" ry="12" fill="url(#plate)"/>
-          <g class="tier tier-3"><rect x="22" y="148" width="196" height="62" rx="14" fill="url(#t3)"/><path d="M22 160 q14 14 28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g>
-          <g class="tier tier-2"><rect x="46" y="94" width="148" height="58" rx="13" fill="url(#t2)"/><path d="M46 106 q12 12 24.6 0 t24.6 0 t24.6 0 t24.6 0 t24.6 0 t24.6 0" fill="none" stroke="#ffd2e2" stroke-width="7" stroke-linecap="round"/></g>
-          <g class="tier tier-1"><rect x="72" y="44" width="96" height="54" rx="12" fill="url(#t1)"/><path d="M72 56 q12 12 24 0 t24 0 t24 0 t24 0" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g>
-          <g class="topper"><path d="M120 6 l6 14 15 1 -12 9 4 15 -13 -8 -13 8 4 -15 -12 -9 15 -1z" fill="#fff" stroke="#e77b9e" stroke-width="3" stroke-linejoin="round"/></g>
-        </svg>
+        <img class="shot shot-main" src="assets/sugar-hero.jpg" alt="Sugar Crush home page">
+        <img class="shot shot-side" src="assets/sugar-builder.jpg" alt="Sugar Crush cake builder">
         <span class="badge"><span class="live"></span>In development</span>
       </div>
       <div class="wip-info">
         <div class="eyebrow">WEB DEVELOPMENT · PHP &amp; MYSQL</div>
         <h3>Sugar Crush — Custom Cake Studio</h3>
-        <p>A website for a custom-order cake studio, designed and built from scratch. The centrepiece is a live cake builder: choose a flavour for each tier and watch it appear on a stacked cake preview. Visual direction — glossy Y2K, chrome 3D lettering and soft sugary colour.</p>
+        <p>A website for a custom-order cake studio, designed and built from scratch. Signature cakes load from a MySQL database, and the centrepiece is a cake builder: pick 1–3 tiers, each with its own size, sponge and filling, then icing and decorations — and watch the cake picture update live.</p>
         <ol class="progress" aria-label="Project progress">
-          <li class="done">Concept</li>
-          <li class="done">Visual direction</li>
-          <li class="now">Front-end</li>
-          <li>PHP &amp; MySQL</li>
-          <li>Cake builder</li>
-          <li>Launch</li>
+          <li class="done">Design</li>
+          <li class="done">Database</li>
+          <li class="done">Cake builder</li>
+          <li class="done">Bag</li>
+          <li class="now">Accounts &amp; checkout</li>
+          <li>Admin</li>
         </ol>
-        <div class="tools-row"><span>PHP</span><span>MySQL</span><span>HTML &amp; CSS</span><span>JavaScript</span><span>XAMPP</span><span>GitHub</span></div>
+        <div class="tools-row"><span>PHP</span><span>MySQL</span><span>JavaScript fetch</span><span>HTML &amp; CSS</span><span>XAMPP</span></div>
+        <div class="wip-actions">
+          <a class="btn-demo" href="sugar-crush/" target="_blank" rel="noopener" onclick="event.stopPropagation()">View live demo ↗</a>
+          <span class="more-link">Details →</span>
+        </div>
       </div>
     </article>
 
@@ -163,6 +154,6 @@
   </div>
 </dialog>
 
-<script src="script.js?v=2"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>

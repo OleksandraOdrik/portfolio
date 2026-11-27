@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Sugar Crush — custom cakes for life's sweetest moments, baked to order in Galway.">
+    <title>How it works · Sugar Crush</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Homemade+Apple&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600&display=swap">
+    <!-- ?v= changes every time the file changes, so the browser never shows an old copy -->
+    <link rel="stylesheet" href="css/style.css?v=1795791607">
+</head>
+<body>
+<!-- SVG filters that give the big letters their glossy "balloon" look (used from style.css) -->
+<svg class="svg-defs" aria-hidden="true" focusable="false">
+    <filter id="balloon" x="-5%" y="-10%" width="110%" height="130%" color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/>
+        <feSpecularLighting in="blur" surfaceScale="9" specularConstant="1" specularExponent="34" lighting-color="#ffffff" result="spec">
+            <feDistantLight azimuth="240" elevation="52"/>
+        </feSpecularLighting>
+        <feComposite in="spec" in2="SourceAlpha" operator="in" result="shine"/>
+        <feGaussianBlur in="SourceAlpha" stdDeviation="2.5" result="edge"/>
+        <feSpecularLighting in="edge" surfaceScale="4" specularConstant=".9" specularExponent="60" lighting-color="#ffffff" result="spec2">
+            <feDistantLight azimuth="60" elevation="30"/>
+        </feSpecularLighting>
+        <feComposite in="spec2" in2="SourceAlpha" operator="in" result="rim"/>
+        <feComposite in="SourceGraphic" in2="shine" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="lit"/>
+        <feComposite in="lit" in2="rim" operator="arithmetic" k1="0" k2="1" k3=".35" k4="0"/>
+    </filter>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <a class="brand" href="index.html">SUGAR CRUSH<span>✦</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#shop">Shop</a>
+        <a href="builder.html">Custom Cake</a>
+        <a href="how.html" class="is-current" aria-current="page">How it works</a>
+        <a href="index.html#about">About</a>
+    </nav>
+    <a class="bag" href="cart.html" aria-label="Your bag">♡ <span id="bag-count">0</span></a>
+</header>
+<main id="main" class="how-page">
+
+    <div class="page-head">
+        <p class="eyebrow">FROM OUR STUDIO TO YOUR TABLE</p>
+        <h1>How It Works <span>♡</span></h1>
+        <p class="lead">Every cake is baked to order, so nothing sits on a shelf. Here's what happens after you click "Add to bag".</p>
+    </div>
+
+    <ol class="how-steps">
+        <li>
+            <span class="how-num">1</span>
+            <h2>Design it</h2>
+            <p>Build your cake tier by tier, or start from one of our signature cakes.</p>
+        </li>
+        <li>
+            <span class="how-num">2</span>
+            <h2>We bake it</h2>
+            <p>Sponges are baked fresh and iced by hand. Order at least three days ahead.</p>
+        </li>
+        <li>
+            <span class="how-num">3</span>
+            <h2>We pack it</h2>
+            <p>Your cake goes into our pink Sugar Crush box, tied with a satin ribbon.</p>
+        </li>
+        <li>
+            <span class="how-num">4</span>
+            <h2>You enjoy it</h2>
+            <p>We deliver across Galway city on the date you choose, or you can collect it.</p>
+        </li>
+    </ol>
+
+    <section class="box-feature reveal" aria-labelledby="box-title">
+        <div class="box-visual">
+            <img src="images/box.svg" alt="The pink Sugar Crush cake box with a clear window and satin ribbon">
+        </div>
+        <div class="box-text">
+            <p class="eyebrow">OUR SIGNATURE BOX</p>
+            <h2 id="box-title">Wrapped with love <span>♡</span></h2>
+            <ul class="box-points">
+                <li><b>Clear window</b>So you see your cake the moment it arrives.</li>
+                <li><b>Rigid pink box</b>Tall enough for three tiers and strong enough for the car journey.</li>
+                <li><b>Satin ribbon and silver heart seal</b>Ready to give as a gift, no wrapping needed.</li>
+                <li><b>Care card inside</b>How long to keep your cake and when to take it out of the fridge.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title">
+        <p class="eyebrow">GOOD TO KNOW</p>
+        <h2 id="faq-title">Questions</h2>
+        <details>
+            <summary>How far ahead should I order?</summary>
+            <p>At least three days for one or two tiers, and a week for three tiers.</p>
+        </details>
+        <details>
+            <summary>How should I store my cake?</summary>
+            <p>Keep it in the fridge in its box. Take it out 30 minutes before serving so the sponge is soft. It's best eaten within three days.</p>
+        </details>
+        <details>
+            <summary>Can you work around allergies?</summary>
+            <p>Our kitchen uses nuts, gluten, dairy and eggs. Tell us about any allergy in your order message and we'll let you know what we can do.</p>
+        </details>
+        <details>
+            <summary>Where do you deliver?</summary>
+            <p>Anywhere in Galway city. You can also collect from our studio.</p>
+        </details>
+    </section>
+
+    <div class="how-cta">
+        <a class="btn btn-dark" href="builder.html">CREATE YOUR CAKE →</a>
+    </div>
+
+</main>
+<footer>
+    <a class="brand" href="index.html">SUGAR CRUSH<span>✦</span></a>
+    <nav class="footer-nav" aria-label="Footer">
+        <a href="builder.html">Custom Cake</a>
+        <a href="how.html">How it works</a>
+        <a href="cart.html">Your bag</a>
+    </nav>
+    <p>For your sweetest moments ♡</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js?v=1795791607"></script>
+<a href="../" style="position:fixed;left:16px;bottom:16px;z-index:9999;background:#1d1517;color:#f6eee6;font:600 12px/1 system-ui,sans-serif;padding:11px 15px;border-radius:30px;text-decoration:none;box-shadow:0 8px 24px #0004">← Portfolio · demo version</a>
+</body>
+</html>

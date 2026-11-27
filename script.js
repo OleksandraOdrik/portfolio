@@ -35,9 +35,10 @@ const projects = [
 // Work-in-progress project (shown as the featured card above the grid)
 const wip = {
   wip:true, title:'Sugar Crush — Custom Cake Studio', category:'Web Development · In development',
-  tools:'PHP · MySQL · HTML & CSS · JavaScript · XAMPP · GitHub',
-  description:'A website for a custom-order cake studio, designed and built from scratch as a university web development project. Customers can browse cakes and place a custom order, and the centrepiece is a live cake builder: pick a flavour for each tier and watch it appear on a stacked cake preview.',
-  more:'Visual direction: glossy Y2K, chrome 3D lettering and soft sugary colour. The site is in active development — screenshots and a live demo will be added here soon.'
+  tools:'PHP · MySQL · JavaScript fetch · HTML & CSS · XAMPP',
+  gallery:['sugar-hero.jpg','sugar-shop.jpg','sugar-builder.jpg'], demo:'sugar-crush/',
+  description:'A website for a custom-order cake studio, designed and built from scratch for my Dynamic Web Development module. Signature cakes are loaded from a MySQL database with fetch, and the bag is stored in the PHP session with prices always recalculated on the server.',
+  more:'The centrepiece is the cake builder: choose 1–3 tiers, each with its own size, sponge and filling, then an icing colour and decorations, and the cake picture updates live. Next up: accounts, checkout, “my orders” and an admin page. The demo is a static preview — the bag and checkout work in the full PHP version.'
 };
 
 const pad = n => String(n).padStart(2, '0');
@@ -95,8 +96,8 @@ function render(filter = 'all') {
 }
 
 function detailHTML(p) {
-  const media = p.wip
-    ? `<div class="detail-wip">${document.querySelector('.wip-cover').innerHTML}</div>`
+  const media = p.gallery
+    ? `<div class="gallery">${p.gallery.map(g => `<img src="assets/${g}" alt="${p.title} screenshot" loading="lazy">`).join('')}</div>`
     : p.video
       ? `<video controls playsinline preload="metadata" poster="assets/${p.image}"><source src="assets/${p.video}" type="video/mp4"></video>`
       : `<img src="assets/${p.image}" alt="${p.title}">`;
@@ -105,6 +106,7 @@ function detailHTML(p) {
     <h2>${p.title}</h2>
     <div class="tools">${p.tools}</div>
     <p>${p.description}</p>${p.more ? `<p>${p.more}</p>` : ''}
+    ${p.demo ? `<a class="btn-demo" href="${p.demo}" target="_blank" rel="noopener">View live demo ↗</a>` : ''}
     ${p.process ? `<details class="process"><summary>See the R&amp;D page</summary><img src="assets/${p.process}" alt="${p.title} — research and development page" loading="lazy"></details>` : ''}
   </div>`;
 }
