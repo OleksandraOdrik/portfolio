@@ -1,1 +1,168 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Oleksandra Odrikovska — Digital Media, 3D Design, Animation and Film Portfolio"><title>Oleksandra Odrikovska — Creative Portfolio</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body><header class="nav"><a href="#top" class="logo">OO<span>✳</span></a><nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact ↗</a></nav></header><main id="top"><section class="hero"><div class="eyebrow"><span class="dot"></span> DIGITAL MEDIA / CREATIVE PORTFOLIO</div><h1>A little curiosity.<br><em>A lot of creativity.</em><span class="asterisk">✳</span></h1><div class="hero-bottom"><p>I'm <b>Oleksandra Odrikovska</b>, a Computing and Digital Media student who loves bringing ideas to life — through design, animation, film and interactive experiences.</p><a href="#work" class="roundlink" aria-label="Explore work">↘</a></div></section><section id="work" class="work"><div class="section-head"><div><div class="eyebrow">01 / SELECTED WORK</div><h2>Projects<span class="pink">.</span></h2></div><p>A collection of university projects, creative experiments and stories — each one a chance to try something new and learn by making.</p></div><div class="filters"><button class="active" data-filter="all">All projects <span>08</span></button><button data-filter="3d">3D & Interactive</button><button data-filter="motion">Motion & Film</button></div><div class="projects" id="projects"></div></section><section id="about" class="about"><div class="eyebrow">02 / ABOUT</div><h2>Creative thinking.<br><span>Always learning.</span></h2><div class="about-grid"><p>I’m a motivated and curious Digital Media student who enjoys finding new ways to combine creativity and technology. From building 3D scenes and experimenting with animation to planning and filming short stories, I like taking an idea beyond the first sketch and making it real. I enjoy collaborating, learning from feedback and taking on challenges that push my skills further. I’m currently looking for a placement where I can contribute, keep learning and explore the creative industry.</p><div><div class="small-title">WHAT I WORK WITH</div><div class="tags"><span>Blender</span><span>Unity</span><span>Adobe After Effects</span><span>Adobe Photoshop</span><span>Adobe InDesign</span><span>CapCut</span><span>UI/UX Design</span><span>Graphic Design</span><span>Digital Content Creation</span><span>3D Modelling</span><span>Character Animation</span><span>Video Production</span><span>Storyboarding</span><span>HTML &amp; CSS</span><span>JavaScript (fundamentals)</span><span>GitHub</span><span>Team Collaboration</span></div></div></div></section><section id="contact" class="contact"><div class="eyebrow">03 / CONTACT</div><h2>Let's make<br><i>something</i> happen<span class="pink">.</span></h2><p>Open to creative opportunities, collaborations and placement roles in digital media.</p><div class="contact-links"><a href="mailto:odriksa@gmail.com">Email me ↗</a><a href="https://github.com/OleksandraOdrik" target="_blank" rel="noopener">GitHub ↗</a></div></section></main><footer>© 2026 Oleksandra Odrikovska <span>Designed to create. Built to explore.</span></footer><dialog id="detail"><button class="close" aria-label="Close project">×</button><div id="detailBody"></div></dialog><script src="script.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Oleksandra Odrikovska — Digital Media, 3D Design, Animation, Film and Web Portfolio">
+<meta name="theme-color" content="#f7f5f1">
+<title>Oleksandra Odrikovska — Creative Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a href="#top" class="logo" aria-label="Back to top">OO<span>✳</span></a>
+  <span class="status-pill"><span class="live"></span>Open to placements</span>
+  <nav>
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact" class="nav-cta">Contact ↗</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <div class="eyebrow reveal"><span class="dot"></span> DIGITAL MEDIA / CREATIVE PORTFOLIO</div>
+      <h1 class="reveal">A little curiosity.<br><em>A lot of creativity.</em><span class="asterisk">✳</span></h1>
+      <div class="hero-bottom reveal">
+        <p>I'm <b>Oleksandra Odrikovska</b>, a Computing and Digital Media student who brings ideas to life through design, 3D, animation, film and the web.</p>
+        <a href="#work" class="roundlink" aria-label="Explore work">↘</a>
+      </div>
+    </div>
+    <div class="hero-stack" aria-hidden="true">
+      <figure class="clip clip-1"><video src="assets/runway-walk.mp4" poster="assets/runway-new.jpg" muted autoplay loop playsinline preload="metadata"></video><figcaption>Runway in Motion</figcaption></figure>
+      <figure class="clip clip-2"><video src="assets/balls.mp4" poster="assets/balls.jpg" muted autoplay loop playsinline preload="metadata"></video><figcaption>Balls &amp; Buckets</figcaption></figure>
+      <figure class="clip clip-3"><img src="assets/kinetic-frame.jpg" alt=""><figcaption>I Do It Anyways</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>3D Modelling</span><i>✳</i><span>Character Animation</span><i>✳</i><span>Motion Design</span><i>✳</i><span>Short Film</span><i>✳</i><span>Game Dev</span><i>✳</i><span>UI/UX</span><i>✳</i><span>Web Development</span><i>✳</i>
+      <span>3D Modelling</span><i>✳</i><span>Character Animation</span><i>✳</i><span>Motion Design</span><i>✳</i><span>Short Film</span><i>✳</i><span>Game Dev</span><i>✳</i><span>UI/UX</span><i>✳</i><span>Web Development</span><i>✳</i>
+    </div>
+  </div>
+
+  <!-- WORK -->
+  <section id="work" class="work">
+    <div class="section-head reveal">
+      <div>
+        <div class="eyebrow">01 / SELECTED WORK</div>
+        <h2>Projects<span class="pink">.</span></h2>
+      </div>
+      <p>University projects, creative experiments and stories — each one a chance to try something new and learn by making.</p>
+    </div>
+
+    <!-- In progress: Sugar Crush -->
+    <article class="wip reveal" id="wip" tabindex="0" role="button" aria-label="View Sugar Crush — in development">
+      <div class="wip-cover">
+        <div class="sparkle s1">✦</div><div class="sparkle s2">✧</div><div class="sparkle s3">✦</div>
+        <div class="chrome">Sugar<br>Crush</div>
+        <svg class="cake" viewBox="0 0 240 230" role="img" aria-label="Illustration of a three-tier cake">
+          <defs>
+            <linearGradient id="t1" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffd2e2"/><stop offset="1" stop-color="#f08bb0"/></linearGradient>
+            <linearGradient id="t2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#a77a68"/><stop offset="1" stop-color="#5e3b30"/></linearGradient>
+            <linearGradient id="t3" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff6dc"/><stop offset="1" stop-color="#f1d99a"/></linearGradient>
+            <linearGradient id="plate" x1="0" x2="1"><stop offset="0" stop-color="#d9dde6"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#aab0bd"/></linearGradient>
+          </defs>
+          <ellipse cx="120" cy="212" rx="110" ry="12" fill="url(#plate)"/>
+          <g class="tier tier-3"><rect x="22" y="148" width="196" height="62" rx="14" fill="url(#t3)"/><path d="M22 160 q14 14 28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g>
+          <g class="tier tier-2"><rect x="46" y="94" width="148" height="58" rx="13" fill="url(#t2)"/><path d="M46 106 q12 12 24.6 0 t24.6 0 t24.6 0 t24.6 0 t24.6 0 t24.6 0" fill="none" stroke="#ffd2e2" stroke-width="7" stroke-linecap="round"/></g>
+          <g class="tier tier-1"><rect x="72" y="44" width="96" height="54" rx="12" fill="url(#t1)"/><path d="M72 56 q12 12 24 0 t24 0 t24 0 t24 0" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g>
+          <g class="topper"><path d="M120 6 l6 14 15 1 -12 9 4 15 -13 -8 -13 8 4 -15 -12 -9 15 -1z" fill="#fff" stroke="#e77b9e" stroke-width="3" stroke-linejoin="round"/></g>
+        </svg>
+        <span class="badge"><span class="live"></span>In development</span>
+      </div>
+      <div class="wip-info">
+        <div class="eyebrow">WEB DEVELOPMENT · PHP &amp; MYSQL</div>
+        <h3>Sugar Crush — Custom Cake Studio</h3>
+        <p>A website for a custom-order cake studio, designed and built from scratch. The centrepiece is a live cake builder: choose a flavour for each tier and watch it appear on a stacked cake preview. Visual direction — glossy Y2K, chrome 3D lettering and soft sugary colour.</p>
+        <ol class="progress" aria-label="Project progress">
+          <li class="done">Concept</li>
+          <li class="done">Visual direction</li>
+          <li class="now">Front-end</li>
+          <li>PHP &amp; MySQL</li>
+          <li>Cake builder</li>
+          <li>Launch</li>
+        </ol>
+        <div class="tools-row"><span>PHP</span><span>MySQL</span><span>HTML &amp; CSS</span><span>JavaScript</span><span>XAMPP</span><span>GitHub</span></div>
+      </div>
+    </article>
+
+    <div class="filters reveal" role="tablist">
+      <button class="active" data-filter="all">All projects <span data-count="all"></span></button>
+      <button data-filter="3d">3D &amp; Interactive <span data-count="3d"></span></button>
+      <button data-filter="motion">Motion &amp; Film <span data-count="motion"></span></button>
+    </div>
+    <div class="projects" id="projects"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="eyebrow reveal">02 / ABOUT</div>
+    <h2 class="reveal">Creative thinking.<br><span>Always learning.</span></h2>
+    <div class="about-grid">
+      <div class="reveal">
+        <p class="about-lead">I’m a motivated and curious Digital Media student who enjoys finding new ways to combine creativity and technology. From building 3D scenes and experimenting with animation to planning and filming short stories, I like taking an idea beyond the first sketch and making it real.</p>
+        <p>I enjoy collaborating, learning from feedback and taking on challenges that push my skills further. I’m currently looking for a placement where I can contribute, keep learning and explore the creative industry.</p>
+        <div class="stats">
+          <div><b data-stat="projects">8</b><span>finished projects</span></div>
+          <div><b>4</b><span>disciplines — 3D, motion, film, web</span></div>
+          <div><b>1</b><span>website in the works</span></div>
+        </div>
+      </div>
+      <div class="skills reveal">
+        <div class="skill-group">
+          <div class="small-title">SOFTWARE</div>
+          <div class="tags"><span>Blender</span><span>Unity</span><span>After Effects</span><span>Photoshop</span><span>InDesign</span><span>CapCut</span></div>
+        </div>
+        <div class="skill-group">
+          <div class="small-title">DESIGN &amp; MEDIA</div>
+          <div class="tags"><span>UI/UX Design</span><span>Graphic Design</span><span>3D Modelling</span><span>Character Animation</span><span>Video Production</span><span>Storyboarding</span><span>Digital Content</span></div>
+        </div>
+        <div class="skill-group">
+          <div class="small-title">TECHNICAL</div>
+          <div class="tags"><span>HTML &amp; CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span><span>GitHub</span><span>Team Collaboration</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="eyebrow reveal">03 / CONTACT</div>
+    <h2 class="reveal">Let's make<br><i>something</i> happen<span class="pink">.</span></h2>
+    <p class="reveal">Open to creative opportunities, collaborations and placement roles in digital media.</p>
+    <div class="mail reveal">
+      <a href="mailto:odriksa@gmail.com" class="mail-link">odriksa@gmail.com <span>↗</span></a>
+      <button class="copy" data-copy="odriksa@gmail.com">Copy</button>
+    </div>
+    <div class="contact-links reveal">
+      <a href="https://github.com/OleksandraOdrik" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>© 2026 Oleksandra Odrikovska</span>
+  <span>Designed to create. Built to explore.</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+
+<dialog id="detail">
+  <button class="close" aria-label="Close project">×</button>
+  <div id="detailBody"></div>
+  <div class="detail-nav">
+    <button class="prev" aria-label="Previous project">← Prev</button>
+    <button class="next" aria-label="Next project">Next →</button>
+  </div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
