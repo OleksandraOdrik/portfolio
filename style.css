@@ -259,3 +259,10 @@ dialog.single .detail-nav{display:none}
 .shot-single{position:relative;inset:auto;width:90%;height:auto;object-fit:contain;border-radius:10px!important;box-shadow:0 30px 60px -15px #000,0 0 0 1px #ffffff1a!important}
 .wip-cover .badge{top:auto;bottom:18px;left:18px}
 @media(max-width:700px){.wip-cover{padding:56px 0 24px}.wip-cover .badge{top:14px;bottom:auto;left:14px}}
+.shots{position:relative;width:90%;display:grid;gap:10px}
+.shots img{width:100%;display:block;border-radius:8px;box-shadow:0 20px 40px -15px #000,0 0 0 1px #ffffff1a;transition:transform .5s var(--ease)}
+.shot-thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.shot-thumbs img{aspect-ratio:16/10;object-fit:cover;object-position:left top}
+.wip:hover .shot-main-img{transform:translateY(-3px)}
+.wip-cover{padding:40px 0 70px}
+@media(max-width:700px){.wip-cover{padding:56px 0 20px}.shots{gap:6px}.shot-thumbs{gap:6px}}
