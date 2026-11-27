@@ -34,11 +34,12 @@ const projects = [
 
 // Work-in-progress project (shown as the featured card above the grid)
 const wip = {
-  wip:true, title:'Sugar Crush — Custom Cake Studio', category:'Web Development · In development',
-  tools:'PHP · MySQL · JavaScript fetch · HTML & CSS · XAMPP',
-  gallery:['sugar-hero.jpg','sugar-shop.jpg','sugar-builder.jpg'], demo:'sugar-crush/',
-  description:'A website for a custom-order cake studio, designed and built from scratch for my Dynamic Web Development module. Signature cakes are loaded from a MySQL database with fetch, and the bag is stored in the PHP session with prices always recalculated on the server.',
-  more:'The centrepiece is the cake builder: choose 1–3 tiers, each with its own size, sponge and filling, then an icing colour and decorations, and the cake picture updates live. Next up: accounts, checkout, “my orders” and an admin page. The demo is a static preview — the bag and checkout work in the full PHP version.'
+  wip:true, title:'Sugar Crush — Custom Cake Studio', category:'University project · Dynamic Web Development Framework, ATU',
+  tools:'PHP · MySQL · JavaScript · HTML & CSS · Figma',
+  gallery:['sugar-hero.jpg'],
+  // demo:'sugar-crush/',   // add back when the live demo is online
+  description:'A custom cake shop website built with PHP and MySQL. Customers build a cake tier by tier — shape, size, sponge and filling for each tier, buttercream colour, piping style and toppings — and see it drawn live as they choose.',
+  more:'Features: cake builder with live SVG drawing, signature cakes loaded from the database with fetch(), session bag, server-side price check and responsive design. My role: design (moodboard, Figma wireframes, visual style) and front-end and back-end development.'
 };
 
 const pad = n => String(n).padStart(2, '0');
