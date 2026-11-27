@@ -36,7 +36,7 @@ const projects = [
 const wip = {
   wip:true, title:'Sugar Crush — Custom Cake Studio', category:'University project · Dynamic Web Development Framework, ATU',
   tools:'PHP · MySQL · JavaScript · HTML & CSS · Figma',
-  gallery:['sugar-hero.jpg','sugar-menu.jpg'],
+  gallery:['sugar-hero.jpg','sugar-builder.jpg','sugar-menu.jpg','sugar-film.jpg'],
   // demo:'sugar-crush/',   // add back when the live demo is online
   description:'A custom cake shop website built with PHP and MySQL. Customers build a cake tier by tier — shape, size, sponge and filling for each tier, buttercream colour, piping style and toppings — and see it drawn live as they choose.',
   more:'Features: cake builder with live SVG drawing, signature cakes loaded from the database with fetch(), session bag, server-side price check and responsive design. My role: design (moodboard, Figma wireframes, visual style) and front-end and back-end development.'
@@ -98,7 +98,7 @@ function render(filter = 'all') {
 
 function detailHTML(p) {
   const media = p.gallery
-    ? `<div class="gallery">${p.gallery.map(g => `<img src="assets/${g}?v=5" alt="${p.title} screenshot" loading="lazy">`).join('')}</div>`
+    ? `<div class="gallery">${p.gallery.map(g => `<img src="assets/${g}?v=6" alt="${p.title} screenshot" loading="lazy">`).join('')}</div>`
     : p.video
       ? `<video controls playsinline preload="metadata" poster="assets/${p.image}"><source src="assets/${p.video}" type="video/mp4"></video>`
       : `<img src="assets/${p.image}" alt="${p.title}">`;
